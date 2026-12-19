@@ -1,4 +1,4 @@
-# Your Pillow Texts You at Midnight — Most Stable Relationship
+# Your Pillow Texts You at Midnight — Drooled on the Evidence
 
 [![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
 [![Rank](https://make.fun/badge/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364/indra260/pillow-texts-1217/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
@@ -9,8 +9,9 @@ one short funny line from the thing you sleep on, written
 deterministically to `/output/entry.txt` within the 140-character
 gate and finished with a period.
 
-Only a pillow can file this report: flipped nine times, cried on
-the cool side, and still the most stable relationship in the room.
+The pillow is the sole witness: it heard the 2:13 a.m. confession,
+sat through the rehearsed text twice, and took the drool directly
+on the evidence.
 
 ## Run
 
